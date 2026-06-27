@@ -1858,7 +1858,7 @@ def main_menu():
         print("  ║" + " " * pad + title + " " * (w - pad - len(title)) + "║")
         print("  ║" + " " * w + "║")
         print("  ╚" + bar + "╝" + C.R)
-        print(f"  {C.DIM}models & custom nodes — set up safely, never breaks your Python{C.R}")
+        print(f"  {C.DIM}models & custom nodes — added safely, without overwriting your packages{C.R}")
         hr()
         print(f"  {C.B}[1]{C.R}  Merge a Hugging Face model")
         print(f"  {C.B}[2]{C.R}  Install a ComfyUI custom node")

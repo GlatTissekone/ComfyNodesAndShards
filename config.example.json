@@ -1,0 +1,11 @@
+{
+  "output_dir": "output",
+  "download_method": "auto",
+  "python_exe": "",
+  "keep_config": false,
+  "keep_raw": false,
+  "beep": false,
+  "scanned_python": false,
+  "node_python": "",
+  "node_custom_nodes": ""
+}

@@ -1,0 +1,21 @@
+# --- local backup snapshots — never distribute ---
+complete script pre configs/
+
+# --- personal / per-user files (never distribute these) ---
+# config.json   = your own paths & settings (auto-created on first run)
+# merges.log    = your merge history
+# restore/      = your install snapshots (machine-specific)
+# output/       = downloaded / merged models
+# .cache_*/     = temporary download caches
+config.json
+merges.log
+restore/
+output/
+.cache_*/
+
+# --- OS / Python junk ---
+desktop.ini
+Thumbs.db
+__pycache__/
+*.pyc
+*.part
